@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Media Showcase</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 16px;
+      line-height: 1.5;
+      color: #222;
+    }
+
+    h1 {
+      margin-top: 32px;
+      margin-bottom: 8px;
+      font-size: 1.6rem;
+    }
+
+    .media-title {
+      font-weight: bold;
+      margin: 0 0 4px;
+    }
+
+    .media-desc {
+      margin: 0 0 14px;
+      color: #555;
+      font-size: 0.95rem;
+    }
+
+    .video-box {
+      background: #111;
+      padding: 12px;
+      border-radius: 10px;
+      box-shadow:#111;
+    }
+
+    video {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>My Fav Audio</h1>
+  <p class="media-title">15-Second Sample Track</p>
+  <p class="media-desc">A short test audio clip from SampleLib, with a local file fallback in your project folder.</p>
+  <audio controls preload="metadata">
+    <source src="https://samplelib.com/mp3/sample-9s.mp3" type="audio/mpeg">
+    <source src="sampleAudio.mp3" type="audio/mpeg">
+  </audio>
+
+  <h1>My Fav Video</h1>
+  <p class="media-title">10-Second Sample Clip</p>
+  <p class="media-desc">A short test video clip from SampleLib, with a local file fallback inside the media folder.</p>
+  <div class="video-box">
+    <video controls preload="metadata">
+      <source src="https://samplelib.com/mp4/sample-10s-720p.mp4" type="video/mp4">
+      <source src="sampleVideo.mp4" type="video/mp4">
+    </video>
+  </div>
+
+</body>
+</html>
