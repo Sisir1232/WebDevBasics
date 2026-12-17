@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tables</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+
+        th,
+        td {
+            border: 1px solid black;
+            padding: 8px 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+        #avg{
+            border-left: none;
+            border-bottom: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>1. Simple Table with Border</h2>
+    <table>
+        <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Subject</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Ram</td>
+            <td>Data Structures</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Sita</td>
+            <td>Operating Systems</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Hari</td>
+            <td>Embedded Systems</td>
+        </tr>
+    </table>
+
+    <h2>2. Table with Rowspan and Colspan</h2>
+    <table>
+        <tr>
+            <th rowspan="2">Name</th>
+            <th colspan="2">Marks</th>
+            <th rowspan="2">Total</th>
+        </tr>
+        <tr>
+            <th>Theory</th>
+            <th>Practical</th>
+        </tr>
+        <tr>
+            <td>Ram</td>
+            <td>60</td>
+            <td>30</td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td>Sita</td>
+            <td>65</td>
+            <td>28</td>
+            <td>93</td>
+        </tr>
+        <tr>
+            <td colspan="3" id="avg">Class Average</td>
+            <td>91.5</td>
+        </tr>
+    </table>
+
+</body>
+</html>
