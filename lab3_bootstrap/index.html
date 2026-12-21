@@ -54,7 +54,7 @@
   <nav class="navbar bg-warning sticky-top">
     <div class="container">
       <a class="navbar-brand fw-bold" href="index.html">
-        <i class="bi bi-bag-heart-fill me-1"></i>
+      <i class="bi bi-bag-heart-fill"></i>
         BazaarBox
       </a>
       <a class="btn btn-dark order-md-3" href="cart.html" aria-label="Cart">
@@ -95,6 +95,137 @@
       </button>
     </div>
     
+
+
+    <!-- Row columns: 3 per row on phones, 6 from md -->
+    <h5 class="mt-4" id="categories">Categories</h5>
+    <div class="row row-cols-3 row-cols-md-5 g-2 text-center">
+      <div class="col">
+        <div class="bg-warning-subtle border rounded p-3">🎮<br>Gadgets</div>
+      </div>
+      <div class="col">
+        <div class="bg-warning-subtle border rounded p-3">👕<br>Fashion</div>
+      </div>
+      <div class="col">
+        <div class="bg-warning-subtle border rounded p-3">🏠<br>Home</div>
+      </div>
+      <div class="col">
+        <div class="bg-warning-subtle border rounded p-3">📚<br>Books</div>
+      </div>
+      <div class="col">
+        <div class="bg-warning-subtle border rounded p-3">⚽<br>Sports</div>
+      </div>
+      <div class="col">
+        <div class="bg-warning-subtle border rounded p-3">💄<br>Beauty</div>
+      </div>
+      <div class="col">
+        <div class="bg-warning-subtle border rounded p-3">🧸<br>Toys</div>
+      </div>
+      <div class="col">
+        <div class="bg-warning-subtle border rounded p-3">🛒<br>Grocery</div>
+      </div>
+      <div class="col">
+        <div class="bg-warning-subtle border rounded p-3">⌚<br>Watches</div>
+      </div>
+      <div class="col">
+        <div class="bg-warning-subtle border rounded p-3">💍<br>Jewellery</div>
+      </div>
+    </div>
+
+    <!-- Flex utilities: title on left, button on right -->
+    <div class="d-flex justify-content-between align-items-center mt-4 mb-2">
+      <h5 class="mb-0 text-danger" id="flash">Flash sale</h5>
+      <a href="product.html" class="btn btn-sm btn-outline-danger">Shop more</a>
+    </div>
+
+    <!-- Cards in a grid: h-100 gives equal height -->
+    <div class="row row-cols-2 row-cols-md-4 g-3">
+      <div class="col">
+        <div class="card h-100 bg-warning-subtle shadow-sm">
+          <div class="ratio ratio-4x3">
+            <img src="https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp" class="object-fit-contain rounded-top" alt="headphones">
+          </div>
+          <div class="card-body">
+            <h6 class="card-title">
+              <a href="product.html" class="link-dark text-decoration-none">Wireless headphones</a>
+            </h6>
+            <p class="text-danger fw-bold mb-1">Rs. 1,299</p>
+            <small class="text-muted text-decoration-line-through">Rs. 2,000</small>
+            <span class="badge text-bg-danger">-35%</span>
+            <div class="progress mt-2" role="progressbar" aria-label="Stock sold">
+              <div class="progress-bar bg-danger w-75">75% sold</div>
+            </div>
+          </div>
+          <div class="card-footer bg-transparent border-0 d-grid">
+            <button class="btn btn-warning btn-sm">Add to cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 bg-warning-subtle shadow-sm">
+          <div class="ratio ratio-4x3">
+            <img src="https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp" class="object-fit-contain rounded-top" alt="smartwatch">
+          </div>
+          <div class="card-body">
+            <h6 class="card-title">
+              <a href="product.html" class="link-dark text-decoration-none">Smart watch</a>
+            </h6>
+            <p class="text-danger fw-bold mb-1">Rs. 2,499</p>
+            <small class="text-muted text-decoration-line-through">Rs. 3,500</small>
+            <span class="badge text-bg-danger">-29%</span>
+            <div class="progress mt-2" role="progressbar" aria-label="Stock sold">
+              <div class="progress-bar bg-danger w-50">50% sold</div>
+            </div>
+          </div>
+          <div class="card-footer bg-transparent border-0 d-grid">
+            <button class="btn btn-warning btn-sm">Add to cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 bg-warning-subtle shadow-sm">
+          <div class="ratio ratio-4x3">
+            <img src="https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp" class="object-fit-contain rounded-top" alt="backpack">
+          </div>
+          <div class="card-body">
+            <h6 class="card-title">
+              <a href="product.html" class="link-dark text-decoration-none">College backpack</a>
+            </h6>
+            <p class="text-danger fw-bold mb-1">Rs. 999</p>
+            <small class="text-muted text-decoration-line-through">Rs. 1,600</small>
+            <span class="badge text-bg-danger">-38%</span>
+            <div class="progress mt-2" role="progressbar" aria-label="Stock sold">
+              <div class="progress-bar bg-danger w-75">75% sold</div>
+            </div>
+          </div>
+          <div class="card-footer bg-transparent border-0 d-grid">
+            <button class="btn btn-warning btn-sm">Add to cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 bg-warning-subtle shadow-sm">
+          <div class="ratio ratio-4x3">
+            <img src="https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp" class="object-fit-contain rounded-top" alt="shoes">
+          </div>
+          <div class="card-body">
+            <h6 class="card-title">
+              <a href="product.html" class="link-dark text-decoration-none">Running shoes</a>
+            </h6>
+            <p class="text-danger fw-bold mb-1">Rs. 1,850</p>
+            <small class="text-muted text-decoration-line-through">Rs. 2,800</small>
+            <span class="badge text-bg-danger">-34%</span>
+            <div class="progress mt-2" role="progressbar" aria-label="Stock sold">
+              <div class="progress-bar bg-danger w-50">50% sold</div>
+            </div>
+          </div>
+          <div class="card-footer bg-transparent border-0 d-grid">
+            <button class="btn btn-warning btn-sm">Add to cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
 
 
 
