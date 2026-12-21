@@ -97,38 +97,58 @@
     
 
 
-    <!-- Row columns: 3 per row on phones, 6 from md -->
+ <!-- Row columns: 3 per row on phones, 5 from md -->
     <h5 class="mt-4" id="categories">Categories</h5>
     <div class="row row-cols-3 row-cols-md-5 g-2 text-center">
       <div class="col">
-        <div class="bg-warning-subtle border rounded p-3">🎮<br>Gadgets</div>
+        <div class="bg-warning-subtle border rounded p-3">
+          <i class="bi bi-controller fs-4 d-block mb-1"></i>Gadgets
+        </div>
       </div>
       <div class="col">
-        <div class="bg-warning-subtle border rounded p-3">👕<br>Fashion</div>
+        <div class="bg-warning-subtle border rounded p-3">
+          <i class="bi bi-person-standing fs-4 d-block mb-1"></i>Fashion
+        </div>
       </div>
       <div class="col">
-        <div class="bg-warning-subtle border rounded p-3">🏠<br>Home</div>
+        <div class="bg-warning-subtle border rounded p-3">
+          <i class="bi bi-house-door fs-4 d-block mb-1"></i>Home
+        </div>
       </div>
       <div class="col">
-        <div class="bg-warning-subtle border rounded p-3">📚<br>Books</div>
+        <div class="bg-warning-subtle border rounded p-3">
+          <i class="bi bi-book fs-4 d-block mb-1"></i>Books
+        </div>
       </div>
       <div class="col">
-        <div class="bg-warning-subtle border rounded p-3">⚽<br>Sports</div>
+        <div class="bg-warning-subtle border rounded p-3">
+          <i class="bi bi-trophy fs-4 d-block mb-1"></i>Sports
+        </div>
       </div>
       <div class="col">
-        <div class="bg-warning-subtle border rounded p-3">💄<br>Beauty</div>
+        <div class="bg-warning-subtle border rounded p-3">
+          <i class="bi bi-stars fs-4 d-block mb-1"></i>Beauty
+        </div>
       </div>
       <div class="col">
-        <div class="bg-warning-subtle border rounded p-3">🧸<br>Toys</div>
+        <div class="bg-warning-subtle border rounded p-3">
+          <i class="bi bi-puzzle fs-4 d-block mb-1"></i>Toys
+        </div>
       </div>
       <div class="col">
-        <div class="bg-warning-subtle border rounded p-3">🛒<br>Grocery</div>
+        <div class="bg-warning-subtle border rounded p-3">
+          <i class="bi bi-cart3 fs-4 d-block mb-1"></i>Grocery
+        </div>
       </div>
       <div class="col">
-        <div class="bg-warning-subtle border rounded p-3">⌚<br>Watches</div>
+        <div class="bg-warning-subtle border rounded p-3">
+          <i class="bi bi-smartwatch fs-4 d-block mb-1"></i>Watches
+        </div>
       </div>
       <div class="col">
-        <div class="bg-warning-subtle border rounded p-3">💍<br>Jewellery</div>
+        <div class="bg-warning-subtle border rounded p-3">
+          <i class="bi bi-gem fs-4 d-block mb-1"></i>Jewellery
+        </div>
       </div>
     </div>
 
@@ -351,6 +371,45 @@
   </footer>
   
 
+    <div class="modal fade" id="loginModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Login</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <label for="loginEmail" class="form-label">Email</label>
+          <input type="email" id="loginEmail" class="form-control mb-3">
+          <label for="loginPass" class="form-label">Password</label>
+          <input type="password" id="loginPass" class="form-control mb-3">
+          <button type="button" class="btn btn-warning w-100">Login</button>
+          <button type="button" class="btn btn-link w-100" data-bs-toggle="modal" data-bs-target="#signupModal">New here? Sign up</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="signupModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Sign up</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <label for="signName" class="form-label">Full name</label>
+          <input type="text" id="signName" class="form-control mb-3">
+          <label for="signEmail" class="form-label">Email</label>
+          <input type="email" id="signEmail" class="form-control mb-3">
+          <label for="signPass" class="form-label">Password</label>
+          <input type="password" id="signPass" class="form-control mb-3">
+          <button type="button" class="btn btn-warning w-100">Sign up</button>
+          <button type="button" class="btn btn-link w-100" data-bs-toggle="modal" data-bs-target="#loginModal">Have an account? Login</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
